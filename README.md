@@ -38,7 +38,7 @@ El caché permite abrir la estructura de la app temporalmente, pero no sustituye
 - Lunes a jueves: mañana 07:00–11:30 (4,5 h) y tarde 13:00–17:30 (4,5 h).
 - Viernes: mañana 07:00–11:00 (4 h) y tarde 13:00–16:00 (3 h).
 - Total previsto: 43 h semanales por persona (86 h entre ambos).
-- Meta mensual compartida: 80 h.
-- Deuda inicial compartida: 122 h; solo el excedente por encima de 80 h de cada mes descuenta la deuda.
+- Meta mensual compartida: 60 h en diciembre y enero; 80 h de febrero a noviembre.
+- Deuda inicial compartida: 122 h; una vez alcanzada la meta de cada mes, el excedente descuenta la deuda.
 
 Importante: compartí la app y la planilla solo con personas de confianza.
